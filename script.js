@@ -132,7 +132,7 @@ async function startWedding() {
     await loadImage(gif, gifSrc);
 
     // مدت نمایش شروع: ۸ ثانیه. برای هماهنگی با طول GIF قابل تغییر است.
-    setTimeout(showInvitation, 8000);
+    setTimeout(showInvitation, 7000);
   } catch (error) {
     console.error("خطا در اجرای دعوت‌نامه:", error);
     alert("GIF بارگذاری نشد. مسیر فایل و نام آن را در GitHub بررسی کنید.");
